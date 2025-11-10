@@ -1,0 +1,6 @@
+CONCLUSIONES - Pruebas E2E y API con Cypress
+
+1. Se implementó un flujo E2E funcional en SauceDemo que realiza login, agrega dos productos, completa el checkout y valida la confirmación del pedido.
+2. Se implementaron pruebas API contra Petstore que cubren CRUD básico y búsqueda por estado.
+3. Se aplicaron buenas prácticas: separación de datos en fixtures, centralización de URLs en cypress.config.js, y uso de specPattern para incluir tests E2E y de API.
+4. Se recomienda integrarlo en CI (GitHub Actions) y habilitar generación de reportes (mochawesome o similar) para evidencias automatizadas.
